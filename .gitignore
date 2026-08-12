@@ -1,0 +1,6 @@
+build/
+.vscode/launch.context.json
+*.elf
+*.hex
+*.bin
+*.map
